@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head><link rel="icon" type="image/png" sizes="32x32" href="https://www.kol-toda.co.il/icons/site-32.png"><link rel="apple-touch-icon" href="https://www.kol-toda.co.il/icons/site-180.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>הקישור לא נפתח? נשלח לכם את הקובץ במייל – הקול החמישי</title>
+<meta name="description" content="קישור לחומר שלא נפתח אצלכם בגלל סינון? הדביקו אותו כאן, ותקבלו את הקובץ עצמו (PDF, Word, מצגת, דף HTML או תיקייה שלמה) במייל · בחינם">
+<style>
+:root{--acc:#0e7c86;--acc2:#0a5f67;--ink:#1f2933;--soft:#5b6670;--line:#d8dee4;--bg:#f6f8f9;--card:#fff;--ok:#1b7f3b;--bad:#b42318}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+.wrap{max-width:720px;margin:0 auto;padding:16px}
+.hero{border-radius:18px;overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.08);background:#fff}
+.hero img{display:block;width:100%;height:auto}
+h1{font-size:26px;margin:18px 0 4px}
+.lead{color:var(--soft);margin:0 0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+label{display:block;font-weight:700;margin:12px 0 6px}
+input{width:100%;font:inherit;font-size:17px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#fff}
+input:focus{outline:2px solid var(--acc);border-color:var(--acc)}
+input[type=email],input[type=url]{direction:ltr;text-align:left}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+button{margin-top:16px;width:100%;font:inherit;font-size:18px;font-weight:700;padding:13px;border:0;border-radius:12px;background:var(--acc);color:#fff;cursor:pointer}
+button:hover{background:var(--acc2)}button:disabled{opacity:.55;cursor:default}
+.msg{margin-top:14px;padding:12px 14px;border-radius:12px;display:none}
+.msg.ok{display:block;background:#e9f7ee;color:var(--ok);border:1px solid #b7e2c4}
+.msg.bad{display:block;background:#fdecea;color:var(--bad);border:1px solid #f5c2bd}
+.msg.wait{display:block;background:#eef6f7;color:var(--acc2);border:1px solid #c5e3e6}
+.msg ul{margin:6px 0 0;padding-inline-start:20px}
+.how{margin-top:18px}
+.how h2{font-size:19px;margin:0 0 6px}
+.how li{margin-bottom:4px}
+.small{font-size:14px;color:var(--soft)}
+.sig{margin-top:22px;padding:14px 16px;border-radius:14px;background:#fff7e6;border:1px solid #f0d9a8}
+.sig a{color:var(--acc2)}
+</style>
+<meta property="og:title" content="הקישור לא נפתח? נשלח לכם את הקובץ במייל – הקול החמישי">
+<meta property="og:description" content="קישור לחומר שלא נפתח אצלכם בגלל סינון? הדביקו אותו כאן, ותקבלו את הקובץ עצמו (PDF, Word, מצגת, דף HTML או תיקייה שלמה) במייל · בחינם">
+<meta property="og:image" content="https://www.kol-toda.co.il/bemail/og/sr-bemail-index.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://www.kol-toda.co.il/bemail/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="הקול החמישי – יהודה טאוב">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.kol-toda.co.il/bemail/">
+<script async src="https://www.kol-toda.co.il/a.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero"><img src="img/hero.webp" alt="אבא ובן מול מחשב, על המסך מעטפה וכפתור שליחה" width="1200" height="675"></div>
+  <h1>הקישור לא נפתח? נשלח לכם את הקובץ במייל</h1>
+  <p class="lead">יש סינונים שחוסמים קבצים בגוגל דרייב ובאתרים אחרים. הדביקו כאן את הקישור, ותקבלו את הקובץ עצמו כקובץ מצורף למייל.</p>
+
+  <form class="card" id="f" novalidate>
+    <label for="url">הקישור שלא נפתח</label>
+    <input id="url" type="url" inputmode="url" placeholder="https://..." autocomplete="off" required>
+    <label for="email">המייל שלכם</label>
+    <input id="email" type="email" inputmode="email" placeholder="name@example.com" autocomplete="email" required>
+    <div class="hp" aria-hidden="true"><label>לא למלא<input id="hp" tabindex="-1" autocomplete="off"></label></div>
+    <button id="go" type="submit">📧 שלחו לי את הקובץ</button>
+    <div id="msg" class="msg" role="status" aria-live="polite"></div>
+  </form>
+
+  <div class="how card">
+    <h2>מה נשלח?</h2>
+    <ul>
+      <li><b>קובץ PDF, Word, מצגת או תמונה</b> – אותו קובץ בדיוק.</li>
+      <li><b>מסמך או מצגת של גוגל</b> – גם PDF וגם קובץ Word/PowerPoint שאפשר לערוך.</li>
+      <li><b>תיקייה בגוגל דרייב</b> – הקבצים שבתוכה (עד 20 קבצים ו-15 מגה במייל אחד).</li>
+      <li><b>דף אינטרנט</b> – קובץ HTML. שומרים אותו במחשב ופותחים בלחיצה כפולה.</li>
+    </ul>
+    <p class="small">סרטונים (יוטיוב) וקבצים גדולים מ-15 מגה אי אפשר לשלוח במייל. קובץ אחד נשלח תוך כמה שניות, תיקייה שלמה – עד שתי דקות. אם המייל לא מגיע, בדקו בתיקיית הספאם או בקידומי מכירות.</p>
+  </div>
+
+  <div class="sig">📚 עוד חומרי לימוד – חינם, במאגר הקול החמישי: <a href="https://www.kol-toda.co.il/search/">https://www.kol-toda.co.il/search/</a><br>
+    המאגר המלא: <a href="https://www.kol-toda.co.il/">https://www.kol-toda.co.il/</a></div>
+</div>
+<script>
+// 13.12.2026: the form -> kol-bot /sendlink (bot-worker/src/sendlink.js) downloads the material and mails it from 8436092
+const API = "https://kol-bot.kol-bot.workers.dev/sendlink";
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const ERR = {
+  url: "הקישור לא נראה תקין. העתיקו אותו שוב, מתחיל ב-https://",
+  email: "כתובת המייל לא נראית תקינה.",
+  video: "סרטונים אי אפשר לשלוח במייל.",
+  form: "טופס גוגל אי אפשר לשלוח כקובץ.",
+  private: "הקובץ לא פתוח לציבור, ולכן גם אנחנו לא יכולים להוריד אותו. אפשר לבקש ממי ששלח את הקישור לפתוח אותו לכל מי שיש לו את הקישור.",
+  too_big: "הקובץ גדול מדי למייל (יותר מ-15 מגה).",
+  download: "לא הצלחנו להוריד את החומר מהקישור הזה.",
+  addr_limit: "לכתובת הזו כבר נשלחו היום הרבה קבצים. נסו שוב מחר.",
+  ip_limit: "נשלחו מכאן היום הרבה בקשות. נסו שוב מחר.",
+  daily_limit: "הגענו למכסת המיילים של היום. נסו שוב מחר.",
+  send: "החומר הורד, אבל השליחה במייל נכשלה. נסו שוב בעוד כמה דקות.",
+  server: "יש תקלה זמנית. נסו שוב בעוד כמה דקות."
+};
+try { const p = new URLSearchParams(location.search); if (p.get("url")) $("url").value = p.get("url"); const m = localStorage.getItem("bemail-email"); if (m) $("email").value = m; } catch (e) {}
+function show(cls, html) { const m = $("msg"); m.className = "msg " + cls; m.innerHTML = html; }
+$("f").onsubmit = async e => {
+  e.preventDefault();
+  const url = $("url").value.trim(), email = $("email").value.trim();
+  if (!/^https?:\/\/\S+$/i.test(url)) return show("bad", ERR.url);
+  if (!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(email)) return show("bad", ERR.email);
+  try { localStorage.setItem("bemail-email", email); } catch (e) {}
+  $("go").disabled = true; show("wait", "⏳ מורידים את החומר ושולחים… (קובץ – כמה שניות, תיקייה שלמה – עד שתי דקות)");
+  let r, d = {};
+  try { r = await fetch(API, {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({url, email, hp: $("hp").value})}); d = await r.json(); }
+  catch (e) { d = {error: "server"}; }
+  $("go").disabled = false;
+  if (d.ok) {
+    const files = (d.files || []).map(f => `<li>${esc(f.name)}</li>`).join(""), sk = (d.skipped || []).map(s => `<li>${esc(s.title || "קובץ")} – ${esc(s.why)}</li>`).join("");
+    show("ok", `✅ נשלח ל-<b dir="ltr">${esc(email)}</b>:<ul>${files}</ul>${sk ? `<div style="margin-top:8px">לא צורפו:</div><ul>${sk}</ul>` : ""}<div class="small" style="margin-top:6px">לא רואים את המייל? בדקו בספאם.</div>`);
+    $("url").value = "";
+  } else show("bad", ERR[d.error] || ERR.server);
+};
+</script>
+</body>
+</html>
